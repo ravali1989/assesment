@@ -1,0 +1,13 @@
+| Column                    | Type                 | Description              |
+| ------------------------- | -------------------- | ------------------------ |
+| Job ID                    | Numeric              | Unique job identifier    |
+| Agency                    | String (Categorical) | NYC agency posting job   |
+| Business Title            | String               | Job title                |
+| Job Category              | String (Categorical) | IT, Finance, Legal, etc. |
+| Salary Range From         | Numeric              | Minimum salary           |
+| Salary Range To           | Numeric              | Maximum salary           |
+| Salary Frequency          | String               | Annual / Hourly          |
+| Posting Date              | Date                 | Job posted date          |
+| Minimum Qual Requirements | String               | Degree / experience      |
+| Preferred Skills          | String               | Skills text              |
+| Job Description           | String               | Detailed description     |
